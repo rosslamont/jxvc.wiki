@@ -92,7 +92,7 @@ Next the maven dependencies, including our additional validation library for Rel
 <dependency>
     <groupId>com.componentcorp.xml.validation</groupId>
     <artifactId>relaxng-compact</artifactId>
-    <version>${project.version}</version>
+    <version>0.9.1</version>
 </dependency>
 ```
 
