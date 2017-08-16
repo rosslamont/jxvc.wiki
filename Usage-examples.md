@@ -1,6 +1,6 @@
 All validators are typically loaded using the mechanisms mentioned in the JAXP documentation.
 
-# Basic xml-model Example
+## Basic xml-model Example
 
 Say we want to validate the following xml file:
 
@@ -68,7 +68,7 @@ public class Sample1 {
 ```
 
 
-# Validating against other types of Schema (e.g. Relax NG Compact)
+## Validating against other types of Schema (e.g. Relax NG Compact)
 
 Validating against another sort of schema is almost as simple.  The only substantial difference is you have to make sure the right validation libraries are available.  First, the xml file.
 
