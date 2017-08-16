@@ -68,6 +68,32 @@ public class Sample1 {
 ```
 
 
-# Validating a RelaxNG schema
+# Validating against other types of Schema (e.g. Relax NG Compact)
 
-Note to self: Talk about library dependencies and why uber does not depend upon relax ng libs.
+Validating against another sort of schema is almost as simple.  The only substantial difference is you have to make sure the right validation libraries are available.  First, the xml file.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://componentcorp/schema/jxvc/test/simpletest.rnc" 
+    schematypens="http://www.iana.org/assignments/media-types/application/relax-ng-compact-syntax" ?>
+<root xmlns="http://componentcorp.com/schema/jxvc/test/simpleRootSchema">
+    <child/>
+</root>
+```
+
+Next the maven dependencies, including our additional validation library for Relax NG Compact
+
+```xml
+<dependency>
+    <groupId>com.componentcorp.xml.validation</groupId>
+    <artifactId>ixvc</artifactId>
+    <version>0.9.1</version>
+</dependency>
+<dependency>
+    <groupId>com.componentcorp.xml.validation</groupId>
+    <artifactId>relaxng-compact</artifactId>
+    <version>${project.version}</version>
+</dependency>
+```
+
+The java code is identical to the first example.
