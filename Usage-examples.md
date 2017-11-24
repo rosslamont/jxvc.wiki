@@ -86,7 +86,7 @@ Next the maven dependencies, including our additional validation library for Rel
 ```xml
 <dependency>
     <groupId>com.componentcorp.xml.validation</groupId>
-    <artifactId>ixvc</artifactId>
+    <artifactId>jxvc</artifactId>
     <version>0.9.1</version>
 </dependency>
 <dependency>
