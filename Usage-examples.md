@@ -22,7 +22,7 @@ To validate this file, you first need the following maven dependency in your jav
 ```xml
 <dependency>
     <groupId>com.componentcorp.xml.validation</groupId>
-    <artifactId>ixvc</artifactId>
+    <artifactId>jxvc</artifactId>
     <version>0.9.1</version>
 </dependency>
 ```
